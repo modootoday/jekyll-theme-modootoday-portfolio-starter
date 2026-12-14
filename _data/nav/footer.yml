@@ -1,0 +1,13 @@
+# The site footer: link columns and a copyright line.
+columns:
+  - title: Work
+    items:
+      - {title: All projects, url: /work/}
+      - {title: Harbor app, url: /work/harbor-app/}
+      - {title: Open data portal, url: /work/open-data-portal/}
+  - title: About
+    items:
+      - {title: Resume, url: /resume/}
+      - {title: Links, url: /links/}
+      - {title: Contact, url: /contact/}
+copyright: © Ada Example

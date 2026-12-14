@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: reading-course.md
+permalink: /work/reading-course/index.md
+---

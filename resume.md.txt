@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: resume.md
+permalink: /resume/index.md
+---
