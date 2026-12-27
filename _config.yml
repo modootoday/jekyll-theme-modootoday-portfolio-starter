@@ -7,11 +7,21 @@ markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
 kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
+include: [.well-known]
 exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
   # The look on top of the theme: editorial, product, stage, studio or terminal. Remove the line for the base look.
   preset: studio
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  csp: strict
+  schema: {strict: true}
+  og_image: {path: /assets/images/og.webp, alt: "Example Portfolio — Product design and engineering", width: 1200, height: 630}
+  search: {palette: true}
+  pwa: {enabled: true, short_name: "Portfolio"}
+  print: true
+  indieweb: {enabled: true, h_card: true}
+  link_preview: true
+  page_actions: {open_in: [claude, chatgpt]}
 defaults:
   - {scope: {path: ""}, values: {layout: doc, pagination: false}}
