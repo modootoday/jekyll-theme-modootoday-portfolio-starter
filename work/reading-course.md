@@ -13,7 +13,9 @@ year: 2024
 stack: [Jekyll, Sass]
 cta: {label: All work, url: /work/}
 ---
-The school's after-hours reading club met once a week around a shared set of novels. When students missed a meeting or forgot their paper packet, they lost track of the week's reading prompt before the next session.
+The school reading club met weekly around shared novels.
+
+When students missed a meeting or forgot their packet, they lost that week's reading prompt.
 
 ## Problem
 

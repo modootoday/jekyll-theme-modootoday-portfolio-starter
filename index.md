@@ -8,6 +8,11 @@ hero:
   actions:
     - {label: See the work, url: /work/}
     - {label: Read the resume, url: /resume/}
+  image:
+    path: /assets/images/hero.svg
+    alt: "Portfolio showcase grid featuring Harbor app, Open data portal, Brand refresh, and Reading course"
+    width: 960
+    height: 540
 ---
 ## What I do
 

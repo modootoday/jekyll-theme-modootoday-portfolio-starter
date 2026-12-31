@@ -13,7 +13,9 @@ year: 2025
 stack: [Figma, Illustrator]
 cta: {label: All work, url: /work/}
 ---
-Example Bakery had expanded from one corner shop to three neighborhood locations over four years. Along the way each store adopted its own chalkboard lettering, box stickers and flyer colors, weakening recognition for repeat customers.
+Example Bakery expanded from one corner shop to three locations over four years.
+
+Each store adopted different lettering, stickers, and flyer colors, weakening recognition.
 
 ## Problem
 

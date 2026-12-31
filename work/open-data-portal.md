@@ -15,7 +15,9 @@ year: 2025
 stack: [Jekyll, Liquid, JavaScript]
 cta: {label: All work, url: /work/}
 ---
-Example City stored public transport, parks and budget datasets inside a read-only shared folder. Residents and local journalists had no reliable way to tell which file was current or what each column represented.
+Example City stored transit, parks, and budget datasets in a read-only shared folder.
+
+Residents and journalists could not tell which file was current or what each column meant.
 
 ## Problem
 

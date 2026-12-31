@@ -15,7 +15,9 @@ year: 2026
 stack: [Swift, Kotlin, Figma]
 cta: {label: All work, url: /work/}
 ---
-Example Ferries previously distributed seasonal timetables on folded paper flyers and PDF scans. Riders struggled to read return times in glare on open decks, and cell coverage dropped roughly ten minutes offshore.
+Example Ferries previously distributed seasonal timetables on paper flyers and PDF scans.
+
+Riders struggled to read return times in deck glare, and cell coverage dropped ten minutes offshore.
 
 ## Problem
 
